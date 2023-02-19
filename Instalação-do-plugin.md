@@ -19,6 +19,7 @@ Para instalar o plugin é muito simples, basta seguir os passos abaixo:
 ![image](https://user-images.githubusercontent.com/79768534/219937255-87c51575-eb90-46c6-82b6-d7922c21f4e8.png)
 
 
-![image](https://user-images.githubusercontent.com/79768534/219937370-11500289-2fed-4f2e-b5cd-b7d5215de3e8.png)
+![image](https://user-images.githubusercontent.com/79768534/219937413-a163e0f0-0e63-476f-a43f-86b2e729027f.png)
+
 
 
