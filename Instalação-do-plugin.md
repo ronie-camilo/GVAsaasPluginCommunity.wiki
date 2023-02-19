@@ -13,3 +13,6 @@ Para instalar o plugin é muito simples, basta seguir os passos abaixo:
 6º Vai ser necessário você reiniciar o Gvinci2023 para que o plugin apareça/funcione.
 
 7º Se o plugin apresentar algum erro ou o código gerado estiver com algum erro, faça a correção você mesmo ou avise aqui na comunidade para que alguém possa corrigir.
+
+
+![image](https://user-images.githubusercontent.com/79768534/219937255-87c51575-eb90-46c6-82b6-d7922c21f4e8.png)
