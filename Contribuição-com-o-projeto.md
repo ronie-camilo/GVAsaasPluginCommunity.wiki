@@ -1,6 +1,18 @@
 Para contribuir basta seguir os passos abaixo:
 
 
+1º Abra o Visual Studio
+
+2º Vá à opção Clonar um repositório
+
+3º Insira o endereço do repositório do plugin https://github.com/ronie-camilo/GVAsaasPluginCommunity
+
+4º Observe e anote o caminho que vai ser criado o clone do repositório e clique em clonar
+
+5º Basta aguardar e pronto, já pode contribuir com o projeto.
+
+6º Fique atento as alterações do projeto e bom trabalho
+
 
 ![Snag_7b6f470](https://user-images.githubusercontent.com/79768534/219938061-e94285fe-4b53-48e2-a51b-7795d05d5356.png)
 
